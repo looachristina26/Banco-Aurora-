@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banco Aurora | Banca clara, decisiones simples</title>
+<meta name="description" content="Banco Aurora - cuentas, tarjetas y prestamos pensados para que entiendas cada movimiento de tu dinero.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome (iconografia profesional) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#inicio" class="brand">
+      <img src="assets/img/logo.svg" alt="Logotipo Banco Aurora" class="brand-mark">
+      <span class="brand-name">Banco Aurora</span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-burger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="main-nav" aria-label="Navegacion principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#cuentas">Cuentas</a></li>
+        <li><a href="#galeria">Sucursales</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="btn btn-gold nav-cta">Abrir cuenta</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" class="hero">
+    <img src="assets/img/hero-bg.svg" alt="Fachada clasica del Banco Aurora al atardecer" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow"><i class="fa-solid fa-building-columns"></i> Banca de confianza desde 2011</p>
+      <h1>Banco Aurora</h1>
+      <p class="hero-lead">Tu dinero, explicado con claridad. Cuentas, tarjetas y prestamos sin letra chica, pensados para que decidas con tranquilidad.</p>
+      <div class="hero-actions">
+        <a href="#cuentas" class="btn btn-gold">Ver cuentas</a>
+        <a href="#contacto" class="btn btn-outline">Hablar con un asesor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CUENTAS (CARDS) ===================== -->
+  <section id="cuentas" class="section cuentas">
+    <div class="container">
+      <p class="section-eyebrow">Productos</p>
+      <h2 class="section-title">Una cuenta para cada momento</h2>
+      <p class="section-lead">Elegi la opcion que mejor acompaña tus movimientos diarios. Podes cambiar de plan cuando quieras, sin costo.</p>
+
+      <div class="cards-row">
+
+        <article class="card">
+          <img src="assets/img/card-ahorro.svg" alt="Ilustracion de la Cuenta Ahorro" class="card-img">
+          <div class="card-body">
+            <h3>Cuenta Ahorro</h3>
+            <p>Hace crecer tu dinero de forma simple, con interes automatico y sin montos minimos para empezar.</p>
+            <a href="#contacto" class="btn btn-outline btn-sm">Quiero esta cuenta</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/img/card-corriente.svg" alt="Ilustracion de la Cuenta Corriente" class="card-img">
+          <div class="card-body">
+            <h3>Cuenta Corriente</h3>
+            <p>Pensada para tu dia a dia: transferencias, pagos de servicios y extracciones sin limites molestos.</p>
+            <a href="#contacto" class="btn btn-outline btn-sm">Quiero esta cuenta</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/img/card-tarjeta.svg" alt="Ilustracion de la Tarjeta Debito Aurora" class="card-img">
+          <div class="card-body">
+            <h3>Tarjeta Debito</h3>
+            <p>Comprá donde quieras y controlá cada gasto al instante desde la app, sin sorpresas a fin de mes.</p>
+            <a href="#contacto" class="btn btn-outline btn-sm">Quiero esta tarjeta</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIA ===================== -->
+  <section id="galeria" class="section galeria">
+    <div class="container">
+      <p class="section-eyebrow">Conoce Aurora</p>
+      <h2 class="section-title">Nuestras sucursales y servicios</h2>
+      <p class="section-lead">Una mirada a como trabajamos, quienes te atienden y las herramientas que tenes disponibles.</p>
+
+      <div class="gallery-grid">
+        <img src="assets/img/g1-sucursal.svg" alt="Sucursal central de Banco Aurora">
+        <img src="assets/img/g2-atencion.svg" alt="Atencion personalizada en sucursal">
+        <img src="assets/img/g3-appmovil.svg" alt="Aplicacion de banca movil Aurora">
+        <img src="assets/img/g4-ahorro.svg" alt="Ilustracion sobre la cultura del ahorro">
+        <img src="assets/img/g5-prestamos.svg" alt="Prestamos personales Aurora">
+        <img src="assets/img/g6-seguridad.svg" alt="Seguridad y respaldo de tus fondos">
+        <img src="assets/img/g7-inversiones.svg" alt="Herramientas de inversion Aurora">
+        <img src="assets/img/g8-equipo.svg" alt="Nuestro equipo de asesores">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section id="contacto" class="section contacto">
+    <div class="container contacto-inner">
+      <div class="contacto-info">
+        <p class="section-eyebrow">Contacto</p>
+        <h2 class="section-title">Hablemos de tu proxima cuenta</h2>
+        <p class="section-lead">Completa el formulario y un asesor de Aurora te responde dentro de las 24 horas habiles.</p>
+        <ul class="contact-details">
+          <li><i class="fa-solid fa-phone"></i> +54 11 4000-2025</li>
+          <li><i class="fa-solid fa-envelope"></i> hola@bancoaurora.com</li>
+          <li><i class="fa-solid fa-location-dot"></i> Av. Siempre Viva 742, Buenos Aires</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Correo electronico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+        </div>
+
+        <div class="form-row">
+          <label for="telefono">Telefono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Ej: 11 5555 5555">
+        </div>
+
+        <div class="form-row">
+          <label for="motivo">Motivo de contacto</label>
+          <select id="motivo" name="motivo">
+            <option value="">Elegi una opcion</option>
+            <option value="abrir-cuenta">Abrir una cuenta</option>
+            <option value="tarjeta">Consulta sobre tarjetas</option>
+            <option value="prestamo">Consulta sobre prestamos</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <fieldset class="form-row">
+          <legend>Preferis que te contactemos por</legend>
+          <div class="radio-group">
+            <label><input type="radio" name="preferencia" value="telefono" checked> Telefono</label>
+            <label><input type="radio" name="preferencia" value="email"> Email</label>
+            <label><input type="radio" name="preferencia" value="whatsapp"> WhatsApp</label>
+          </div>
+        </fieldset>
+
+        <div class="form-row checkbox-row">
+          <label><input type="checkbox" name="novedades"> Quiero recibir novedades y promociones de Aurora</label>
+        </div>
+
+        <div class="form-row">
+          <label for="comentarios">Comentarios</label>
+          <textarea id="comentarios" name="comentarios" rows="4" placeholder="Contanos que necesitas"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gold">Enviar consulta</button>
+          <button type="reset" class="btn btn-outline">Limpiar</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/img/logo.svg" alt="Logotipo Banco Aurora" class="brand-mark small">
+      <span>Banco Aurora</span>
+    </div>
+    <nav class="footer-nav" aria-label="Navegacion de pie de pagina">
+      <a href="#inicio">Inicio</a>
+      <a href="#cuentas">Cuentas</a>
+      <a href="#galeria">Sucursales</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+  </div>
+  <p class="footer-legal">Banco Aurora es un proyecto ficticio creado con fines academicos. &copy; 2025.</p>
+</footer>
+
+</body>
+</html>

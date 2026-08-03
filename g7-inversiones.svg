@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+<rect width="500" height="500" fill="#F5F1E7"/>
+
+<polyline points="130,340 200,280 250,310 320,220 380,180" fill="none" stroke="#1E6E63" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="380" cy="180" r="10" fill="#C79A3D"/>
+<rect x="120" y="345" width="270" height="4" fill="#10233F" opacity="0.4"/>
+<text x="250" y="440" font-family="Georgia,serif" font-size="20" fill="#10233F" text-anchor="middle">Inversiones</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+<rect width="500" height="500" fill="#F5F1E7"/>
+
+<path d="M250 110 L350 150 V240 C350 320 300 370 250 390 C200 370 150 320 150 240 V150 Z" fill="#173456"/>
+<path d="M250 130 L330 163 V240 C330 305 290 345 250 363 C210 345 170 305 170 240 V163 Z" fill="#1E6E63"/>
+<circle cx="250" cy="230" r="26" fill="#C79A3D"/>
+<rect x="240" y="250" width="20" height="30" fill="#C79A3D"/>
+<text x="250" y="440" font-family="Georgia,serif" font-size="20" fill="#10233F" text-anchor="middle">Seguridad y Respaldo</text>
+</svg>

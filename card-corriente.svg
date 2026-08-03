@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+<rect width="600" height="400" fill="#F5F1E7"/>
+<circle cx="300" cy="180" r="150" fill="#10233F" opacity="0.12"/>
+  <rect x="150" y="220" width="300" height="30" fill="#1E6E63"/>
+  <rect x="150" y="260" width="220" height="30" fill="#2C8A7B"/>
+  <rect x="150" y="180" width="120" height="200" fill="none"/>
+  <path d="M180 200 L300 130 L420 200 L420 220 L180 220 Z" fill="#10233F"/>
+  <text x="300" y="110" font-family="Georgia,serif" font-size="26" fill="#10233F" text-anchor="middle">Cuenta Corriente</text>
+</svg>

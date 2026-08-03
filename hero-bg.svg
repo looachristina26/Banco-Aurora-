@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#10233F"/>
+
+<defs>
+  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#173456"/>
+    <stop offset="100%" stop-color="#10233F"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#skyGrad)"/>
+<g opacity="0.55">
+  <rect x="80" y="420" width="90" height="420" fill="#0B1A2E"/>
+  <rect x="190" y="340" width="70" height="500" fill="#0B1A2E"/>
+  <rect x="280" y="480" width="110" height="360" fill="#0B1A2E"/>
+  <rect x="1350" y="380" width="90" height="460" fill="#0B1A2E"/>
+  <rect x="1250" y="460" width="80" height="380" fill="#0B1A2E"/>
+  <rect x="1450" y="300" width="70" height="540" fill="#0B1A2E"/>
+</g>
+<g stroke="#C79A3D" stroke-width="2" opacity="0.35">
+  <line x1="0" y1="760" x2="1600" y2="760"/>
+</g>
+<!-- classical bank facade arches, centered -->
+<g transform="translate(500,300)">
+  <rect x="0" y="260" width="600" height="220" fill="#173456" stroke="#C79A3D" stroke-width="3"/>
+  <rect x="-30" y="230" width="660" height="40" fill="#C79A3D"/>
+  <g fill="#F5F1E7" opacity="0.92">
+    <path d="M20 480 V320 A60 60 0 0 1 140 320 V480 Z"/>
+    <path d="M170 480 V320 A60 60 0 0 1 290 320 V480 Z"/>
+    <path d="M320 480 V320 A60 60 0 0 1 440 320 V480 Z"/>
+    <path d="M470 480 V320 A60 60 0 0 1 590 480 Z"/>
+  </g>
+  <polygon points="-40,230 300,90 640,230" fill="#C79A3D"/>
+  <polygon points="0,225 300,110 600,225" fill="#173456" stroke="#C79A3D" stroke-width="2"/>
+</g>
+<g fill="#C79A3D" opacity="0.8">
+  <circle cx="1200" cy="150" r="3"/>
+  <circle cx="1240" cy="200" r="2"/>
+  <circle cx="300" cy="120" r="2.5"/>
+  <circle cx="360" cy="180" r="2"/>
+  <circle cx="1100" cy="90" r="2"/>
+</g>
+
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+<rect width="500" height="500" fill="#F5F1E7"/>
+
+<ellipse cx="250" cy="270" rx="140" ry="90" fill="#C79A3D"/>
+<circle cx="360" cy="210" r="18" fill="#C79A3D"/>
+<rect x="230" y="180" width="16" height="30" fill="#10233F"/>
+<rect x="330" y="255" width="20" height="16" rx="4" fill="#10233F"/>
+<circle cx="180" cy="330" r="14" fill="#10233F"/>
+<circle cx="220" cy="345" r="14" fill="#10233F"/>
+<text x="250" y="440" font-family="Georgia,serif" font-size="20" fill="#10233F" text-anchor="middle">Cultura del Ahorro</text>
+</svg>
